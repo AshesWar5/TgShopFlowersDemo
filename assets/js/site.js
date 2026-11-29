@@ -1,9 +1,10 @@
 /* ===== Настройки: заполните перед отправкой ===== */
 const CONFIG = {
-  // Бот с Mini App этого демо (в BotFather URL: https://<адрес сайта>/app).
-  // Пока своего бота у цветочного демо нет — пусто, кнопки открывают app.html на сайте.
-  // @tg_shop_demo_1_bot привязан к demo-universal, сюда его не ставить без решения Артура.
-  bot: '',
+  // Бот цветочного демо: кнопки «Открыть демо» открывают Mini App в Telegram
+  // и передают туда название магазина из ?for= и роль (см. shop-name.js).
+  // В BotFather у бота должен стоять URL Mini App: https://shop-flowers-demo.arkblade.ru/app
+  // Если оставить пустым, кнопки откроют app.html на сайте.
+  bot: 'https://t.me/tgShopFlowersDemoBot',
   // Ваш Telegram для связи — появится кнопка «Обсудить проект»
   contact: 'https://t.me/Artur105k'
 };
