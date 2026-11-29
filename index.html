@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="color-scheme" content="dark">
+  <title>Цветочный магазин в Telegram — мини-приложение</title>
+  <meta name="description" content="Мини-приложение для Telegram-канала цветочного магазина: каталог букетов с ценами, доставка к выбранному часу, заказ для другого человека с открыткой и посты, которые обновляются сами.">
+  <meta property="og:title" content="Ваш цветочный магазин прямо в Telegram">
+  <meta property="og:description" content="Букеты с ценами, доставка ко времени, открытка и заказ без переписки. Рабочее демо, которое можно открыть с телефона.">
+  <meta property="og:image" content="assets/img/shots/catalog.jpg">
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=2">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/img/logo.svg" alt=""><span class="bn" data-shop-name>Магазин</span> <span>× Mini App</span></a>
+    <a class="btn btn-primary btn-sm" href="app.html" data-demo>Открыть демо</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <div class="kicker rv"><i></i><span data-kicker>Для цветочных магазинов в Telegram</span></div>
+        <h1 class="rv d1">Ваш магазин <em>прямо в&nbsp;Telegram</em></h1>
+        <p class="lead rv d2">Мини-приложение для Telegram-канала цветочного магазина. Покупатель сразу видит цены и букеты, которые можно собрать сегодня, сам выбирает день и интервал доставки, пишет текст открытки и оформляет заказ за минуту — без переписки с менеджером.</p>
+        <div class="cta rv d3">
+          <a class="btn btn-primary" href="app.html" data-demo>Открыть демо
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#problem">Как это работает</a>
+        </div>
+        <div class="note rv d4">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Открывается внутри Telegram</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Ничего не нужно скачивать</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Под ваши букеты и зоны доставки</span>
+        </div>
+      </div>
+
+      <div class="hero-visual rv d2">
+        <div class="phone p2"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/product.jpg" alt="Карточка букета в приложении"></div></div>
+        <div class="phone p1"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/catalog.jpg" alt="Каталог букетов в приложении"></div></div>
+        <div class="float-chip c1"><div class="ic ic-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div><div><b>Букет к 18:00 принят</b><span>заказ №1047 · 8 990 ₽</span></div></div>
+        <div class="float-chip c2"><div class="ic ic-acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5c0-3 3-3 3 0s-3 2.5-3 2.5M12 6.5c0-3-3-3-3 0s3 2.5 3 2.5M14.5 9c3 0 3 3 0 3M9.5 9c-3 0-3 3 0 3M12 11.5V21"/></svg></div><div><b>Букет дня</b><span>осталось 2</span></div></div>
+        <div class="float-chip c3"><div class="ic ic-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/></svg></div><div><b>Пост в канале обновлён</b><span>автоматически</span></div></div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+    <div class="marquee-cap">В демо — 26 букетов и дополнений для примера (фото — Unsplash). В вашем приложении будут ваши букеты и фото</div>
+
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat rv"><b>1<em> мин</em></b><p>на заказ с доставкой ко времени — без переписки с менеджером</p></div>
+        <div class="stat rv d1"><b>0</b><p>ручных правок постов: раскупленный букет дня исчезает из канала сам</p></div>
+        <div class="stat rv d2"><b>24/7</b><p>заказы на утро принимаются и ночью, когда флористы уже не отвечают</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label rv"><b>01</b>Как сейчас</div>
+        <h2 class="rv d1">Каждый букет начинается с переписки</h2>
+      </div>
+      <div class="problem">
+        <div class="card chats-card rv">
+          <div class="dm-mock" aria-hidden="true">
+            <div class="dm-hd"><b>Чаты</b><span>непрочитанные</span></div>
+            <div class="dm"><i>О</i><div><b>Ольга</b><span>Сколько стоит такой букет?</span></div><time>12:41</time><em>2</em></div>
+            <div class="dm"><i>Д</i><div><b>Дмитрий</b><span>Успеете к 18:00 на Профсоюзную?</span></div><time>12:38</time><em>3</em></div>
+            <div class="dm"><i>М</i><div><b>Марина</b><span>А такой же, но в светлых тонах?</span></div><time>12:30</time><em>1</em></div>
+            <div class="dm"><i>С</i><div><b>Сергей</b><span>Можно открытку и анонимно?</span></div><time>12:17</time><em>2</em></div>
+            <div class="dm"><i>А</i><div><b>Анна</b><span>Букет дня ещё есть?</span></div><time>11:52</time><em>1</em></div>
+          </div>
+          <div>
+            <blockquote>«Сколько стоит? Успеете к шести?» — с этого начинается почти каждый заказ. Цену, состав, время и адрес выясняют в переписке, по одному сообщению.</blockquote>
+            <cite>— так продаёт большинство цветочных магазинов в мессенджерах</cite>
+          </div>
+        </div>
+        <ul class="pains">
+          <li class="rv"><span class="n">01</span><div><b>Цена и время — только по запросу</b><span>Покупатель пишет и ждёт ответа. Цветы — почти всегда срочный подарок: не дождался — заказал в другом месте.</span></div></li>
+          <li class="rv d1"><span class="n">02</span><div><b>Устаревшие посты</b><span>Букет дня раскупили, а пост висит, и люди продолжают спрашивать. Каждую продажу приходится отражать в канале вручную.</span></div></li>
+          <li class="rv d2"><span class="n">03</span><div><b>Заказ для другого человека</b><span>Адрес и телефон получателя, интервал, текст открытки, «не говорите, от кого» — всё собирается из десятка сообщений, и легко что-то перепутать.</span></div></li>
+          <li class="rv d3"><span class="n">04</span><div><b>Пики праздников</b><span>14 февраля, 8 Марта, 1 сентября: сообщений в разы больше, чем обычно, а отвечают те же люди, что и собирают букеты.</span></div></li>
+        </ul>
+      </div>
+      <div class="card personal rv">
+        <div class="q">“</div>
+        <div>
+          <p>Букет почти всегда покупают в подарок и почти всегда к определённому часу. Человеку важно сразу увидеть цену, выбрать время и быть уверенным, что цветы приедут вовремя. Если для этого нужно писать и ждать ответа, часть покупателей уходит туда, где можно просто нажать «Заказать».</p>
+          <small>Автор предложения</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER -->
+  <section id="compare" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label rv"><b>02</b>Было и стало</div>
+        <h2 class="rv d1">Тот же букет — два способа его заказать</h2>
+      </div>
+      <div class="ba">
+        <div class="card rv">
+          <span class="ba-tag old">Сейчас · пост в канале</span>
+          <div class="ba-visual">
+            <div class="tgpost">
+              <img src="assets/products/f01_0.jpg" alt="">
+              <div class="body"><b>Букет дня «Утро»</b><br>Гвоздика, кустовая роза, лимониум<br><br>Цена 3 490₽<br>Осталось: <s class="anim">3</s> <s class="anim">2</s> 1<br><br>Пишите в личку 💌</div>
+              <div class="meta">изменено 14:49</div>
+            </div>
+          </div>
+          <ul class="checks bad">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 7l10 10M17 7 7 17"/></svg>Остаток и раскупленные букеты правят вручную</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 7l10 10M17 7 7 17"/></svg>Цену других размеров и время доставки уточняют в личке</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 7l10 10M17 7 7 17"/></svg>Адрес, получателя и открытку собирают по сообщениям</li>
+          </ul>
+        </div>
+        <div class="card rv d1">
+          <span class="ba-tag new">С приложением</span>
+          <div class="ba-visual app">
+            <div class="phone sm"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/product.jpg" alt="Карточка букета"></div></div>
+          </div>
+          <ul class="checks good">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>В каталоге только то, что можно собрать сегодня</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Цена каждого варианта — 15, 25 или 51 роза — сразу на карточке</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>День, интервал, получатель и открытка — в форме заказа</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT -->
+  <section id="client" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label rv"><b>03</b>Для покупателя</div>
+        <h2 class="rv d1">От поста до букета у двери — меньше минуты</h2>
+        <p class="lead rv d2">Покупатель нажимает кнопку в канале — и попадает в каталог магазина. Без регистрации: имя подставляется из Telegram.</p>
+      </div>
+      <div class="rail">
+        <div class="step rv">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/catalog.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">1</span><div><b>Каталог и бюджет</b><span>Категории, поиск и фильтр «до 3 000 ₽», «до 5 000 ₽» — остаётся то, что подходит по цене.</span></div></div>
+        </div>
+        <div class="step rv d1">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/product.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">2</span><div><b>Карточка букета</b><span>Фото, состав и цена каждого варианта: S, M, L или 15, 25, 51 шт. Последний букет дня подсвечивается.</span></div></div>
+        </div>
+        <div class="step rv d2">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/checkout.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">3</span><div><b>Доставка ко времени</b><span>День и интервал, получатель, текст открытки, «анонимно» и «уточнить адрес у получателя».</span></div></div>
+        </div>
+        <div class="step rv d3">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/success.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">4</span><div><b>Подтверждение и фото</b><span>Статус приходит сообщением от бота, а перед отправкой — фото собранного букета.</span></div></div>
+        </div>
+      </div>
+      <div class="rail-hint">← листайте →</div>
+      <div class="sec-cta rv"><a class="btn btn-light" href="app.html" data-demo>Попробовать как покупатель</a></div>
+    </div>
+  </section>
+
+  <!-- SELLER -->
+  <section id="seller" style="padding-top:40px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label rv"><b>04</b>Для продавца</div>
+        <h2 class="rv d1">Магазин управляется с&nbsp;телефона</h2>
+        <p class="lead rv d2">Панель продавца — в том же приложении, доступ только у ваших сотрудников. Никаких сложных CRM и обучения.</p>
+      </div>
+      <div class="rail">
+        <div class="step rv">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/orders.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">1</span><div><b>Заказы приходят готовыми</b><span>Букет, день и интервал, адрес, получатель и текст открытки — в одной карточке. Статусы: новый → собирается → в пути → доставлен.</span></div></div>
+        </div>
+        <div class="step rv d1">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/editor.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">2</span><div><b>Цены и остатки в два касания</b><span>Продали букет в салоне — нажали «−». Закончился вариант — он исчезает и из приложения, и из поста.</span></div></div>
+        </div>
+        <div class="step rv d2">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/promo.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">3</span><div><b>Акции в один клик</b><span>Скидка на категорию с таймером. Цены пересчитываются сами и возвращаются по окончании.</span></div></div>
+        </div>
+        <div class="step rv d3">
+          <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/dash.jpg" alt="" loading="lazy"></div></div>
+          <div class="t"><span class="n">4</span><div><b>Сводка дня</b><span>Новые заказы, выручка, загрузка по интервалам доставки и что заканчивается.</span></div></div>
+        </div>
+      </div>
+      <div class="rail-hint">← листайте →</div>
+      <div class="sec-cta rv"><a class="btn btn-light" href="app.html?role=seller" data-demo="seller">Попробовать как продавец</a></div>
+    </div>
+  </section>
+
+  <!-- SYNC -->
+  <section id="sync">
+    <div class="wrap sync">
+      <div>
+        <div class="label rv"><b>05</b>Канал и приложение</div>
+        <h2 class="rv d1">Канал остаётся витриной — но обновляется сам</h2>
+        <p class="lead rv d2">Бот публикует букет в канал с кнопкой «Заказать» и дальше следит за остатками и ценами. Продали букет дня — в посте уменьшился остаток. Раскупили — пост удаляется. Вручную ничего править не нужно.</p>
+        <div class="flow">
+          <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div><div><b>Продажа</b><span>Заказ в приложении — или продажа в салоне</span></div></div>
+          <div class="f rv d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4v8l-8 4-8-4V8Z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></div><div><b>Остаток обновлён</b><span>Единая база букетов для приложения, канала и салонов</span></div></div>
+          <div class="f rv d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg></div><div><b>Пост в канале изменён</b><span>Автоматически, за секунды. Подписчики всегда видят актуальное</span></div></div>
+        </div>
+      </div>
+      <div class="sync-visual rv d1">
+        <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><img src="assets/img/shots/channel.jpg" alt="Пост в канале обновился" loading="lazy"></div></div>
+        <div class="float-chip"><div class="ic ic-acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4h4"/></svg></div><div><b>Букет дня раскупили</b><span>пост удалён сам</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO -->
+  <section id="value" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label rv"><b>06</b>Что получает магазин</div>
+        <h2 class="rv d1">Больше заказов — меньше переписки</h2>
+      </div>
+      <div class="bento">
+        <div class="card b-a rv">
+          <div class="inner">
+            <div>
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18 3 21V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5Z"/><path d="M8 9h8M8 13h5"/></svg></div>
+              <h3>Заказы без переписки</h3>
+              <p>Покупатель оформляет заказ сам. Флористы получают готовую заявку в общий Telegram-чат: что собрать, к какому часу и куда везти. Время уходит на букеты, а не на ответы «да, успеем».</p>
+            </div>
+            <div class="notif">
+              <div class="from"><img src="assets/img/logo.svg" alt=""><span data-bot-name>Бот магазина</span></div>
+              <b>💐 Новый заказ №1047</b><br>
+              <div class="row"><span>Красные розы · 25 шт</span><span>8 990 ₽</span></div>
+              <div class="row"><span>Сегодня, 15:00–18:00 · курьер</span></div>
+              <div class="row"><span>Получатель: Анна · +7 925 *** 18 07</span></div>
+              <div class="row"><span>✉️ «С днём рождения, любимая!»</span></div>
+              <div class="act"><span>✅ Принять</span><span>💬 Написать</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="card b-b rv d1">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
+          <h3>Только актуальные букеты</h3>
+          <p>Больше никаких «а этот уже раскупили». Что видно в каталоге — то можно собрать и привезти.</p>
+        </div>
+        <div class="card b-c rv">
+          <div class="big-num">−15%</div>
+          <h3>Акции в один клик</h3>
+          <p>Скидка на категорию или весь каталог, баннер с таймером и анонс в канал.</p>
+        </div>
+        <div class="card b-d rv d1">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
+          <h3>Напоминания о датах</h3>
+          <p>Покупатель отмечает день рождения мамы или годовщину — бот напомнит за 3 дня и предложит букет. Повторные заказы без рекламы.</p>
+        </div>
+        <div class="card b-e rv d2">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4V8Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <h3>Фото букета перед отправкой</h3>
+          <p>Флорист нажимает одну кнопку — покупатель получает фото своего букета в Telegram. Меньше вопросов «а как он выглядит?».</p>
+        </div>
+        <div class="card b-f rv">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3>Статистика продаж</h3>
+          <p>Какие букеты берут чаще, какие интервалы доставки загружены, сколько заказов приходит из канала. Закупка цветов — на основе цифр.</p>
+        </div>
+        <div class="card b-g rv d1">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div>
+          <h3>Можно развивать дальше</h3>
+          <p>Следующими этапами подключается то, что понадобится:</p>
+          <div class="tags"><span>Онлайн-оплата и СБП</span><span>Предзаказы к 8 Марта</span><span>Промокоды</span><span>Программа лояльности</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATION -->
+  <section id="how" style="padding-top:0">
+    <div class="wrap integ">
+      <div class="rv">
+        <div class="tgmock">
+          <div class="hd"><img src="assets/img/logo.svg" alt=""><div><b data-shop-upper>ВАШ МАГАЗИН</b><span>канал магазина</span></div></div>
+          <div class="pin"><i></i><div><b>Закреплённое сообщение</b>Все букеты и доставка — в приложении</div><span class="go">Открыть</span></div>
+          <div class="feed">
+            <div class="tgpost">
+              <img src="assets/products/f02_0.jpg" alt="">
+              <div class="body"><b>Букет дня «Вечер»</b><br>Цена дня <b>4 290 ₽</b><br>Осталось: 2</div>
+              <div class="meta">13:36</div>
+              <span class="kb">💐 Заказать в приложении</span>
+            </div>
+          </div>
+          <div class="bottom"><span class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Открыть магазин</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="label rv"><b>07</b>Запуск</div>
+        <h2 class="rv d1">Как это встроится в ваш канал</h2>
+        <p class="lead rv d2">Канал и привычный формат публикаций остаются. Приложение добавляет к ним кнопку «Заказать».</p>
+        <ul class="ilist">
+          <li class="rv"><span class="n">1</span><div><b>Кнопка «Открыть магазин»</b><span>В закреплённом посте канала и в меню бота — все букеты в один тап.</span></div></li>
+          <li class="rv d1"><span class="n">2</span><div><b>«Заказать в приложении» под каждым букетом</b><span>Из поста — сразу в карточку букета с выбором размера и времени доставки.</span></div></li>
+          <li class="rv d2"><span class="n">3</span><div><b>Бот — администратор канала</b><span>Сам публикует новые букеты, обновляет цены и остаток и убирает раскупленное.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" id="demo">
+    <div class="wrap">
+      <div class="card rv">
+        <div>
+          <h2>Посмотрите демо сами</h2>
+          <p>Это рабочий прототип на примере цветочного магазина. Приложение делается под ваш магазин: ваши букеты, цены, салоны и зоны доставки. Оформите заказ с доставкой к нужному часу — и сразу увидите его в панели продавца. Отметьте, что букет дня раскупили, — и посмотрите, как изменится канал.</p>
+          <div class="cta">
+            <a class="btn btn-light" href="app.html" data-demo>Открыть демо</a>
+            <a class="btn btn-ghost" href="#" data-contact hidden>Обсудить проект</a>
+          </div>
+        </div>
+        <div class="live">
+          <div>
+            <div class="phone"><div class="scr"><div class="sb"><span>9:41</span><span class="ic"><b></b><i></i></span></div><iframe data-src="app.html?embed=1" data-keep-for title="Живое демо приложения" loading="lazy"></iframe></div></div>
+            <div class="live-cap">Живое демо — можно нажимать</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Демо-прототип мини-приложения для цветочных магазинов · 2026</span>
+    <span>Сделано для показа на телефоне · 2026</span>
+  </div>
+</footer>
+
+<script src="assets/js/shop-name.js?v=1"></script>
+<script src="assets/js/site.js?v=2"></script>
+</body>
+</html>
